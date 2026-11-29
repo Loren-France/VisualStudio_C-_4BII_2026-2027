@@ -1,0 +1,26 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="esAvaloniaReGuardiePedoni.MainWindow"
+        Title="esAvaloniaReGuardiePedoni"
+        RequestedThemeVariant="Light">
+    <ScrollViewer>
+        <StackPanel>
+            <Grid ColumnDefinitions="*,*" RowDefinitions="*,*">
+                <WrapPanel Name="wpScacchiera" Grid.Column="0" Grid.Row="0" Margin="10"/>
+                
+                <StackPanel Name="stpAzioni" Grid.Column="1" Grid.Row="0">
+                    <ListBox Name="lstInput" Height="200" Margin="10"/>
+                    <ListBox Name="lstOutput" Height="200" Margin="10"/>
+                </StackPanel>
+
+                <StackPanel Name="stpInterfaccia" Grid.Column="0" Grid.Row="1">
+                    <Button Name="btnPasso" Content="Esegui passo successivo" Click="btnPasso_Click" Height="30" Margin="5"/>
+                    <Button Name="btnEseguiTutto" Content="Esegui tutto" Click="btnEseguiTutto_Click" Height="30" Margin="5"/>
+                </StackPanel>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</Window>
