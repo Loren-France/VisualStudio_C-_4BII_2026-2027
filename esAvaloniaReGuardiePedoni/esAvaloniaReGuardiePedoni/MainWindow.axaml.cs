@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
+using Avalonia.Platform.Storage;
+using Microsoft.Win32;
 
 namespace esAvaloniaReGuardiePedoni;
 
@@ -16,17 +18,8 @@ public partial class MainWindow : Window
     {
         InitializeComponent();
 
-        gestionale.Inizializza("input.txt");
-
         gestionale.AttaccaRe += GestioneAttaccoRe;
         gestionale.Cattura += GestioneCatturaPedina;
-
-        lstInput.ItemsSource = gestionale.ViewCommand;
-        lstInput.SelectedIndex = 0;
-
-        lstOutput.ItemsSource = gestionale.Registro;
-
-        PopolaPanel();
     }
 
     private void btnPasso_Click(object? sender, RoutedEventArgs e)
@@ -132,11 +125,11 @@ public partial class MainWindow : Window
                     btn.Background = Avalonia.Media.Brushes.Red;
 
                 }
-                else if (testo.Contains("🛡️"))
+                else if (testo.Contains("🛡"))
                 {
                     btn.Background = Avalonia.Media.Brushes.LightBlue;
                 }
-                else if (testo.Contains("♟"))
+                else if (testo.Contains('♟'))
                 {
                     btn.Background = Avalonia.Media.Brushes.Yellow;
                 }
@@ -149,7 +142,7 @@ public partial class MainWindow : Window
         {
             if (child is Button btn)
             {
-                btn.Background = Avalonia.Media.Brushes.White;
+                btn.ClearValue(Button.BackgroundProperty);
             }
         }
     }
@@ -159,6 +152,18 @@ public partial class MainWindow : Window
         if (sender is Button btn)
         {
             string nome = btn.Tag.ToString();
+
+            gestionale.Registro.Add($"> Cattura {nome}");
+
+            if (gestionale.NomiGuardie.Contains(nome))
+            {
+                gestionale.Registro.Add($"La Guardia {nome} è stata catturata");
+            }
+            else
+            {
+                gestionale.Registro.Add($"Il Pedone {nome} è stato catturato");
+            }
+
             gestionale.OnCattura(nome);
         }
     }
@@ -182,5 +187,39 @@ public partial class MainWindow : Window
                 }
             }
         }
+    }
+
+    private async void btnApriFile_Click(object? sender, RoutedEventArgs e)
+    {
+        var files = await StorageProvider.OpenFilePickerAsync(
+        new FilePickerOpenOptions
+        {
+            AllowMultiple = false,
+            Title = "Apri file",
+            FileTypeFilter =
+            [
+                new FilePickerFileType("File di testo")
+                {
+                    Patterns = ["*.txt"]
+                }
+            ]
+        });
+
+        if (files.Count == 0)
+            return;
+
+        string? path = files[0].TryGetLocalPath();
+
+        if (path == null)
+            return;
+
+        gestionale.Inizializza(path);
+
+        lstInput.ItemsSource = gestionale.ViewCommand;
+        lstOutput.ItemsSource = gestionale.Registro;
+
+        lstInput.SelectedIndex = 0;
+
+        PopolaPanel();
     }
 }

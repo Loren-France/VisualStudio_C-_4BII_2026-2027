@@ -33,6 +33,7 @@ namespace esAvaloniaReGuardiePedoni
 
         public void OnCattura(string nome)
         {
+            catturati.Add(nome);
             Cattura?.Invoke(this, nome);
         }
 
@@ -43,13 +44,12 @@ namespace esAvaloniaReGuardiePedoni
 
         public void Inizializza(string filePath)
         {
-            this.FileName = filePath;
-            indice = 2;
-            ComandNumber = 0;
-            terminato = false;
-
-            catturati.Clear();
             Registro.Clear();
+            catturati.Clear();
+            terminato = false;
+            ComandNumber = 0;
+            indice = 2;
+            this.FileName = filePath;
 
             if (!File.Exists(FileName))
             {
@@ -65,10 +65,9 @@ namespace esAvaloniaReGuardiePedoni
 
             ViewCommand = new ObservableCollection<string>(comandi);
 
-            for (int i = 3; i < comandi.Length; i++)
-            {
-                ViewCommand.Add(comandi[i]);
-            }
+            ViewCommand.RemoveAt(0);
+            ViewCommand.RemoveAt(0);
+            ViewCommand.RemoveAt(0);
 
             NomeRe = comandi[0].Trim();
 
@@ -179,8 +178,6 @@ namespace esAvaloniaReGuardiePedoni
                 {
                     Registro.Add($"Il Pedone {nome} è stato catturato");
                 }
-
-                catturati.Add(nome);
 
                 OnCattura(nome);
 

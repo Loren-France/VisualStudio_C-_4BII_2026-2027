@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("esAvaloniaReGuardiePedoni")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c56e82b3e3fdf105060d4e20ce77ccdb0db0f5d5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de9d4ba405c0ae8e7ff56c7aadf9c0d75d6186fa")]
 [assembly: System.Reflection.AssemblyProductAttribute("esAvaloniaReGuardiePedoni")]
 [assembly: System.Reflection.AssemblyTitleAttribute("esAvaloniaReGuardiePedoni")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

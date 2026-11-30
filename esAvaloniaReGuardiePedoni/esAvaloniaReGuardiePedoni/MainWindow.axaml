@@ -2,25 +2,46 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        mc:Ignorable="d"
         x:Class="esAvaloniaReGuardiePedoni.MainWindow"
-        Title="esAvaloniaReGuardiePedoni"
+        Title="Regno di Asterion"
+        Width="1200"
+        Height="700"
         RequestedThemeVariant="Light">
-    <ScrollViewer>
-        <StackPanel>
-            <Grid ColumnDefinitions="*,*" RowDefinitions="*,*">
-                <WrapPanel Name="wpScacchiera" Grid.Column="0" Grid.Row="0" Margin="10"/>
-                
-                <StackPanel Name="stpAzioni" Grid.Column="1" Grid.Row="0">
-                    <ListBox Name="lstInput" Height="200" Margin="10"/>
-                    <ListBox Name="lstOutput" Height="200" Margin="10"/>
-                </StackPanel>
 
-                <StackPanel Name="stpInterfaccia" Grid.Column="0" Grid.Row="1">
-                    <Button Name="btnPasso" Content="Esegui passo successivo" Click="btnPasso_Click" Height="30" Margin="5"/>
-                    <Button Name="btnEseguiTutto" Content="Esegui tutto" Click="btnEseguiTutto_Click" Height="30" Margin="5"/>
-                </StackPanel>
-            </Grid>
-        </StackPanel>
-    </ScrollViewer>
+    <Grid ColumnDefinitions="2*,1*" RowDefinitions="*,Auto" Margin="10">
+
+        <Border Grid.Column="0" Grid.Row="0" BorderBrush="Gray" BorderThickness="1" CornerRadius="5" Margin="5" Padding="10">
+            <StackPanel>
+                <TextBlock Text="Castello" FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+                <ScrollViewer>
+                    <WrapPanel Name="wpScacchiera"/>
+                </ScrollViewer>
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Column="1" Grid.Row="0" BorderBrush="Gray" BorderThickness="1" CornerRadius="5" Margin="5" Padding="10">
+            <StackPanel Name="stpAzioni">
+
+                <TextBlock Text="Comandi" FontSize="16" FontWeight="Bold" Margin="10"/>
+
+                <ListBox Name="lstInput" Height="240" Margin="5"/>
+
+                <TextBlock Text="Registro" FontSize="16" FontWeight="Bold" Margin="10"/>
+
+                <ListBox Name="lstOutput" Height="240" Margin="5"/>
+
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Row="1" Grid.ColumnSpan="2" BorderBrush="Gray" BorderThickness="1" CornerRadius="5" Margin="5">
+            <StackPanel Name="stpInterfaccia" Orientation="Horizontal" HorizontalAlignment="Center" Spacing="15" Margin="15">
+                <Button Name="btnApriFile" Content="📂 Apri file" Click="btnApriFile_Click" Width="150" Height="35"/>
+                <Button Name="btnPasso" Content="▶ Passo" Click="btnPasso_Click" Width="150" Height="35"/>
+                <Button Name="btnEseguiTutto" Content="⏩ Esegui tutto" Click="btnEseguiTutto_Click" Width="150" Height="35"/>
+            </StackPanel>
+        </Border>
+
+    </Grid>
+
 </Window>
