@@ -1,0 +1,78 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="600"
+        x:Class="BibliotecaNEW.MainWindow"
+        Title="Biblioteca - Cognome"
+        Width="900" Height="600">
+
+    <Grid RowDefinitions="Auto,*,Auto" ColumnDefinitions="300,*" Margin="10">
+
+        <!-- Riepilogo sempre visibile -->
+        <TextBlock Name="txtRiepilogo" Grid.Row="0" Grid.ColumnSpan="2"
+                   FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <!-- Sinistra: nuovo materiale -->
+        <GroupBox Header="Nuovo materiale" Grid.Row="1" Grid.Column="0" Margin="0,0,10,0">
+            <StackPanel Spacing="5">
+                <TextBlock Text="Tipo"/>
+                <ComboBox Name="cmbTipo" HorizontalAlignment="Stretch"
+                          SelectionChanged="CmbTipo_SelectionChanged">
+                    <ComboBoxItem>Libro</ComboBoxItem>
+                    <ComboBoxItem>Audiolibro</ComboBoxItem>
+                    <ComboBoxItem>Rivista</ComboBoxItem>
+                </ComboBox>
+
+                <TextBlock Text="Codice"/>
+                <TextBox Name="txtCodice"/>
+
+                <TextBlock Text="Titolo"/>
+                <TextBox Name="txtTitolo"/>
+
+                <TextBlock Text="Anno di pubblicazione"/>
+                <TextBox Name="txtAnno"/>
+
+                <TextBlock Name="lblSpecifico" Text="Autore"/>
+                <TextBox Name="txtSpecifico"/>
+
+                <StackPanel Name="pnlDurata" Spacing="5" IsVisible="False">
+                    <TextBlock Text="Durata (minuti)"/>
+                    <TextBox Name="txtDurata"/>
+                </StackPanel>
+
+                <Button Content="Aggiungi" HorizontalAlignment="Stretch" Click="BtnAggiungi_Click"/>
+            </StackPanel>
+        </GroupBox>
+
+        <!-- Destra: elenco, prestito e restituzione -->
+        <Grid Grid.Row="1" Grid.Column="1" RowDefinitions="*,Auto">
+
+            <GroupBox Header="Materiali" Grid.Row="0">
+                <ListBox Name="lstMateriali"/>
+            </GroupBox>
+
+            <Grid Grid.Row="1" ColumnDefinitions="*,*" Margin="0,10,0,0">
+                <GroupBox Header="Prestito" Grid.Column="0" Margin="0,0,5,0">
+                    <StackPanel Spacing="5">
+                        <TextBlock Text="Utente"/>
+                        <TextBox Name="txtUtente"/>
+                        <Button Content="Registra prestito" Click="BtnPresta_Click"/>
+                    </StackPanel>
+                </GroupBox>
+
+                <GroupBox Header="Restituzione" Grid.Column="1" Margin="5,0,0,0">
+                    <StackPanel Spacing="5">
+                        <TextBlock Text="Data di riconsegna"/>
+                        <CalendarDatePicker Name="dtpRiconsegna"/>
+                        <Button Content="Registra restituzione" Click="BtnRestituisci_Click"/>
+                    </StackPanel>
+                </GroupBox>
+            </Grid>
+        </Grid>
+
+        <!-- Messaggi di conferma o di errore -->
+        <TextBlock Name="txtMessaggio" Grid.Row="2" Grid.ColumnSpan="2"
+                   Margin="0,10,0,0" TextWrapping="Wrap"/>
+    </Grid>
+</Window>
