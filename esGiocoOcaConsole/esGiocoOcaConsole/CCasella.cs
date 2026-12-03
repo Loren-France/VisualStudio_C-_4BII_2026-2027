@@ -26,9 +26,9 @@
             Tipoazione = tipo;
         }
 
-        public void LanciaAzione(CCasella DaLanciare)
+        public void LanciaAzione()
         {
-            switch (DaLanciare.Tipoazione)
+            switch (Tipoazione)
             {
                 case Azioni.Nessuna:
                     break;
@@ -62,6 +62,6 @@
             }
         }
 
-
+        
     }
 }

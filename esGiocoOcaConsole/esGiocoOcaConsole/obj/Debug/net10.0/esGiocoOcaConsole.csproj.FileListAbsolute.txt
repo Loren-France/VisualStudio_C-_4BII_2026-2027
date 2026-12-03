@@ -1,0 +1,17 @@
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\bin\Debug\net10.0\esGiocoOcaConsole.exe
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\bin\Debug\net10.0\esGiocoOcaConsole.deps.json
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\bin\Debug\net10.0\esGiocoOcaConsole.runtimeconfig.json
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\bin\Debug\net10.0\esGiocoOcaConsole.runtimeconfig.dev.json
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\bin\Debug\net10.0\esGiocoOcaConsole.dll
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\bin\Debug\net10.0\esGiocoOcaConsole.pdb
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\obj\Debug\net10.0\esGiocoOcaConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\obj\Debug\net10.0\esGiocoOcaConsole.AssemblyInfoInputs.cache
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\obj\Debug\net10.0\esGiocoOcaConsole.AssemblyInfo.cs
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\obj\Debug\net10.0\esGiocoOcaConsole.csproj.CoreCompileInputs.cache
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\obj\Debug\net10.0\esGiocoOcaConsole.sourcelink.json
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\obj\Debug\net10.0\esGiocoOcaConsole.dll
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\obj\Debug\net10.0\refint\esGiocoOcaConsole.dll
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\obj\Debug\net10.0\esGiocoOcaConsole.pdb
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\obj\Debug\net10.0\esGiocoOcaConsole.genruntimeconfig.cache
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\obj\Debug\net10.0\ref\esGiocoOcaConsole.dll
+C:\Users\Loren\OneDrive\Documenti\Informatica\VisualStudio4BII_2026-2027\esGiocoOcaConsole\esGiocoOcaConsole\obj\Debug\net10.0\esGiocoO.0DA303DC.Up2Date

@@ -1,0 +1,42 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Campeggio_Franceschetto.MainWindow"
+        Title="Campeggio_Franceschetto"
+        RequestedThemeVariant="Light">
+    <ScrollViewer>
+        <StackPanel>
+            <TextBlock Text="Campeggio" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20"></TextBlock>
+            <ListBox Name="lstSistemazioni"></ListBox>
+            <TextBlock Text="Selezinare tipo di sistemazione: " Margin="10"></TextBlock>
+            <ComboBox Name="cmbTipo" PlaceholderText="--Seleziona sistemazione--" Margin="10" SelectionChanged="cmbTipo_SelectionChanged">
+                <ComboBoxItem>Piazzola</ComboBoxItem>
+                <ComboBoxItem>Piazzola attrezzata</ComboBoxItem>
+                <ComboBoxItem>Bungalov</ComboBoxItem>
+            </ComboBox>
+
+            <TextBlock Text="Inserire codice sistemazione: " Margin="10"></TextBlock>
+            <TextBox Name="txtCode" Margin="10"></TextBox>
+            <TextBlock Text="Inserire zona della sistemazione: " Margin="10"></TextBlock>
+            <TextBox Name="txtZona" Margin="10"></TextBox>
+
+            <StackPanel Name="pnlPiazzole" IsVisible="False">
+                <TextBlock Text="Inserire superfice della piazzola: " Margin="10"></TextBlock>
+                <TextBox Name="txtSuperfice" Margin="10"></TextBox>
+            </StackPanel>
+
+            <StackPanel Name="pnlBungalov" IsVisible="False">
+                <TextBlock Text="Inserire numero di camere: " Margin="10"></TextBlock>
+                <NumericUpDown Name="nudCamere" Value="1" Maximum="10" Minimum="1" Margin="10"></NumericUpDown>
+            </StackPanel>
+            
+            <Button Name="btnAggiungiSistemazione" Content="Aggiungi sistemazione" Margin="10" Click="btnAggiungiSistemazione_Click"></Button>
+            <TextBlock Name="txtMessage" Text="(Messaggi di errore qui)" Foreground="Red" Margin="10" FontWeight="Bold" ></TextBlock>
+
+            <Button Name="btnArrivo" Content="Arrivo ospite" Margin="10"></Button>
+            <Button Name="btnPartenza" Content="Partenza ospite" Margin="10"></Button>
+        </StackPanel>
+    </ScrollViewer>
+</Window>
